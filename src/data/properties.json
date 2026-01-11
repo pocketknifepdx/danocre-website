@@ -1,0 +1,94 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "slug": "pearl-district-office",
+      "title": "Pearl District Office Space",
+      "address": {
+        "street": "123 NW Flanders St",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97209"
+      },
+      "type": "office",
+      "status": "available",
+      "sqft": 5500,
+      "price": 1850000,
+      "pricePerSqft": 336,
+      "description": "Modern office space in the heart of the Pearl District. Open floor plan with high ceilings and abundant natural light.",
+      "features": [
+        "Open floor plan",
+        "High ceilings",
+        "Natural light",
+        "Street parking",
+        "Near public transit"
+      ],
+      "images": [
+        "pearl-district-1.jpg",
+        "pearl-district-2.jpg"
+      ],
+      "flyerPdf": "pearl-district-office.pdf",
+      "featured": true,
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "slug": "lloyd-center-retail",
+      "title": "Lloyd Center Retail Space",
+      "address": {
+        "street": "456 NE Multnomah St",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97232"
+      },
+      "type": "retail",
+      "status": "available",
+      "sqft": 3200,
+      "leaseRate": 28,
+      "description": "Prime retail location near Lloyd Center with excellent visibility and foot traffic.",
+      "features": [
+        "Corner location",
+        "High visibility",
+        "Ample parking",
+        "Near MAX line"
+      ],
+      "images": [
+        "lloyd-retail-1.jpg",
+        "lloyd-retail-2.jpg"
+      ],
+      "featured": true,
+      "createdAt": "2024-02-01"
+    },
+    {
+      "id": "3",
+      "slug": "industrial-warehouse-se",
+      "title": "SE Industrial Warehouse",
+      "address": {
+        "street": "789 SE Industrial Way",
+        "city": "Portland",
+        "state": "OR",
+        "zip": "97202"
+      },
+      "type": "industrial",
+      "status": "available",
+      "sqft": 15000,
+      "price": 2400000,
+      "pricePerSqft": 160,
+      "description": "Versatile industrial warehouse with loading docks, clear span interior, and office space.",
+      "features": [
+        "Loading docks",
+        "Clear span interior",
+        "Office space included",
+        "Fenced yard",
+        "Easy freeway access"
+      ],
+      "images": [
+        "se-warehouse-1.jpg",
+        "se-warehouse-2.jpg"
+      ],
+      "flyerPdf": "se-warehouse.pdf",
+      "featured": true,
+      "createdAt": "2024-02-15"
+    }
+  ]
+}
